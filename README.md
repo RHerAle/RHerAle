@@ -3,7 +3,8 @@
 <p align="center">
 <a href="https://sentianorbit.es/en/"><img src="assets/sentianorbit.svg" height="34" alt="sentianorbit.es"></a>&nbsp;
 <a href="https://eclipseradar.com/"><img src="assets/eclipseradar.svg" height="34" alt="eclipseradar.com"></a>&nbsp;
-<a href="https://www.linkedin.com/in/ricardoherediaalessandrello"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/ricardoherediaalessandrello"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
+<a href="https://huggingface.co/RHerAle"><img src="assets/huggingface.svg" height="34" alt="Hugging Face"></a>
 </p>
 
 ## 👋 About me
